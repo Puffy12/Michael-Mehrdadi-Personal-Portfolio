@@ -42,5 +42,8 @@
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
     "js-yaml": "^4.3.2"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
